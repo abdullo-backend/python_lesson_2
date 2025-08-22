@@ -1,0 +1,35 @@
+Оғози амалии Python
+Чӣ тавр Python-ро насб кардан
+Барои оғоз, ба ту лозим аст, ки Python-ро дар компютер насб кунӣ:
+Ба вебсайти расмӣ рав: python.org
+
+Версияи охирро боргирӣ (download) ва насб кун.
+агар нафахмидед ин видиоро тамошо кунед
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/swZA4EJnsG0?si=CVgM-vq_Mo4YS0qZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Барои навиштани код, беҳтар аст аз муҳити барномасозӣ (IDE) истифода кунӣ. Маъмултаринҳо:
+
+VS Code → сабук ва қулай
+
+PyCharm → барои лоиҳаҳои калон
+
+Thonny → барои шурӯъкунандагон хеле оддӣ
+
+
+
+Мисол бо print()
+
+Дар Python фармони print() барои нишон додани маълумот истифода мешавад.
+
+print("Салом, ҷаҳон!")
+print("Ман Python-ро меомӯзам")
+
+Мисоли 2 – рақамҳо
+print(5)
+print(10 + 7)
+Мисол
+Версияи Python-и муҳаррирро санҷед:
+import sys
+
+print(sys.version)
